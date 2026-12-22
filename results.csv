@@ -1,0 +1,5 @@
+setup,accuracy,recall,precision
+always say no,0.9652,0.0,0.0
+default,0.9752,0.3391,0.8676
+balanced weights,0.8346,0.7011,0.136
+threshold 0.1,0.9486,0.5977,0.3574
